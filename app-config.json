@@ -1,7 +1,5 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0",
-  "apkUrl": "",
-  "isForceUpdate": false,
-  "isTechWork": false
+  "version_android": 1,
+  "released_version_android": 1,
+  "released_version_android_rustore": 1
 }
