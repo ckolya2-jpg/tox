@@ -1,9 +1,27 @@
 [
   {
-    "region": "RU",
+    "region": "CIS",
     "cdnUrl": "https://ckolya2-jpg.github.io/tox/",
     "cdnBackupUrl": "https://ckolya2-jpg.github.io/tox/",
     "cdnAudioUrl": "https://ckolya2-jpg.github.io/tox/",
-    "cdnSdlMobileUrl": "https://ckolya2-jpg.github.io/tox/"
+    "apiUsername": "",
+    "apiBackupUsername": "",
+    "apiPassword": "",
+    "apiBackupPassword": "",
+    "donateUrl": "https://ckolya2-jpg.github.io/tox/",
+    "donate2ApiUrl": "https://ckolya2-jpg.github.io/tox/",
+    "paymentMarketVerificationUrl": "",
+    "paymentRustoreVerificationUrl": "",
+    "serverRules": "https://ckolya2-jpg.github.io/tox/",
+    "registrationSite": "https://ckolya2-jpg.github.io/tox/",
+    "registrationService": "https://ckolya2-jpg.github.io/tox/",
+    "characterService": "https://ckolya2-jpg.github.io/tox/",
+    "telegramUrl": "https://t.me",
+    "telegramBotUrl": "https://t.me",
+    "vkUrl": "https://vk.com",
+    "discordUrl": "https://discord.com",
+    "policyUrl": "https://ckolya2-jpg.github.io/tox/",
+    "offerUrl": "https://ckolya2-jpg.github.io/tox/",
+    "dataPolicyUrl": "https://ckolya2-jpg.github.io/tox/"
   }
 ]
