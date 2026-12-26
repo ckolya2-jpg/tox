@@ -1,0 +1,1760 @@
+[
+  {
+    "name": "common.bpc",
+    "path": "",
+    "size": 7079207,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "gui.bpc",
+    "path": "",
+    "size": 4374637,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "launcher.bpc",
+    "path": "",
+    "size": 1101927,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "streams.bpc",
+    "path": "audio/audiostream",
+    "size": 87844927,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "GENERIC.bpc",
+    "path": "audio/samples",
+    "size": 7322641,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "STEPS.bpc",
+    "path": "audio/samples",
+    "size": 220690,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "VEHICLE.bpc",
+    "path": "audio/samples",
+    "size": 60881542,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "client-jsons.zip",
+    "path": "jsons",
+    "size": 458245,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "client-jsons.zip",
+    "path": "jsons/en",
+    "size": 433847,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "client-jsons.zip",
+    "path": "jsons/pt-br",
+    "size": 436549,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "BugFix.bpc",
+    "path": "mesh",
+    "size": 3658917,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "DLC_Autumn.bpc",
+    "path": "mesh",
+    "size": 202348,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "DLC_Casino.bpc",
+    "path": "mesh",
+    "size": 5007389,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "DLC_PortJob.bpc",
+    "path": "mesh",
+    "size": 8752908,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_9may26.bpc",
+    "path": "mesh",
+    "size": 1089606,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_BP23_tfs.bpc",
+    "path": "mesh",
+    "size": 510228,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_BP27.bpc",
+    "path": "mesh",
+    "size": 626630,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_BP28.bpc",
+    "path": "mesh",
+    "size": 471577,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_BP29.bpc",
+    "path": "mesh",
+    "size": 403323,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_BP30.bpc",
+    "path": "mesh",
+    "size": 616193,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Black_Friday.bpc",
+    "path": "mesh",
+    "size": 111623,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Cyberfarm.bpc",
+    "path": "mesh",
+    "size": 9659609,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Grom.bpc",
+    "path": "mesh",
+    "size": 348984,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_H25.bpc",
+    "path": "mesh",
+    "size": 19114987,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_H25_Old.bpc",
+    "path": "mesh",
+    "size": 2443181,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Halloween26.bpc",
+    "path": "mesh",
+    "size": 15395201,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_NY26.bpc",
+    "path": "mesh",
+    "size": 24453450,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_NY26_Old.bpc",
+    "path": "mesh",
+    "size": 12690433,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Quest1.bpc",
+    "path": "mesh",
+    "size": 3330563,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Quest2.bpc",
+    "path": "mesh",
+    "size": 25621660,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Quest3.bpc",
+    "path": "mesh",
+    "size": 638486,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Quest4.bpc",
+    "path": "mesh",
+    "size": 54267,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Quest5.bpc",
+    "path": "mesh",
+    "size": 568042,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Quest_Port_Old.bpc",
+    "path": "mesh",
+    "size": 35728,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Season1.bpc",
+    "path": "mesh",
+    "size": 117315,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Season4.bpc",
+    "path": "mesh",
+    "size": 8234992,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Season5.bpc",
+    "path": "mesh",
+    "size": 934573,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Season6.bpc",
+    "path": "mesh",
+    "size": 761122,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Valentin26.bpc",
+    "path": "mesh",
+    "size": 2529267,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Valentin26_Old.bpc",
+    "path": "mesh",
+    "size": 20057,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_World_Cup.bpc",
+    "path": "mesh",
+    "size": 92673,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "FTUE.bpc",
+    "path": "mesh",
+    "size": 2321,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Gun_store.bpc",
+    "path": "mesh",
+    "size": 3957925,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Interiors.bpc",
+    "path": "mesh",
+    "size": 5776030,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Level_Garel.bpc",
+    "path": "mesh",
+    "size": 97224918,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Revert_NY26.bpc",
+    "path": "mesh",
+    "size": 3626285,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Roads3-0.bpc",
+    "path": "mesh",
+    "size": 268382004,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Season_winter26.bpc",
+    "path": "mesh",
+    "size": 21217241,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_accessories_01.bpc",
+    "path": "mesh",
+    "size": 10306731,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_anim.bpc",
+    "path": "mesh",
+    "size": 4880560,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_bp_events.bpc",
+    "path": "mesh",
+    "size": 12674942,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_cars_01.bpc",
+    "path": "mesh",
+    "size": 285229608,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_cars_01_nologo.bpc",
+    "path": "mesh",
+    "size": 283722623,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_collision.bpc",
+    "path": "mesh",
+    "size": 37896775,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_common.bpc",
+    "path": "mesh",
+    "size": 39108,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_hotfix.bpc",
+    "path": "mesh",
+    "size": 84666794,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_legacy_smp.bpc",
+    "path": "mesh",
+    "size": 583373,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_map_00.bpc",
+    "path": "mesh",
+    "size": 63916070,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_map_01.bpc",
+    "path": "mesh",
+    "size": 100474942,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_map_02.bpc",
+    "path": "mesh",
+    "size": 166349921,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_racetrack.bpc",
+    "path": "mesh",
+    "size": 17389402,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_skins_01.bpc",
+    "path": "mesh",
+    "size": 134072784,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "img_event_item_9may.zip",
+    "path": "resources/images/accessories",
+    "size": 226146,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "img_vinyl_9may.zip",
+    "path": "resources/images/accessories",
+    "size": 173108,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "bg_start_screen.zip",
+    "path": "resources/images/backgrounds",
+    "size": 3975278,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "img_100378.zip",
+    "path": "resources/images/pictures",
+    "size": 219628,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "img_case_event20.zip",
+    "path": "resources/images/pictures",
+    "size": 494179,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "img_case_event21.zip",
+    "path": "resources/images/pictures",
+    "size": 483200,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "img_main_raceDerby.zip",
+    "path": "resources/images/pictures",
+    "size": 105829,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "img_raceDerby.zip",
+    "path": "resources/images/pictures",
+    "size": 173849,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "logobrtashkent.zip",
+    "path": "resources/images/pictures",
+    "size": 6027,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "launcher_video.zip",
+    "path": "resources/video",
+    "size": 10027867,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "video.zip",
+    "path": "resources/video",
+    "size": 98132524,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "BugFix.astc.bpc",
+    "path": "textures",
+    "size": 1195281,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "BugFix.astc.bpc.tmb",
+    "path": "textures",
+    "size": 5325,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "BugFix.etc2.bpc",
+    "path": "textures",
+    "size": 1135844,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "BugFix.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 4510,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Characters.astc.bpc",
+    "path": "textures",
+    "size": 13211030,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Characters.astc.bpc.tmb",
+    "path": "textures",
+    "size": 22066,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Characters.etc2.bpc",
+    "path": "textures",
+    "size": 11111933,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Characters.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 18758,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "DLC_Autumn.astc.bpc",
+    "path": "textures",
+    "size": 3235422,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "DLC_Autumn.astc.bpc.tmb",
+    "path": "textures",
+    "size": 16341,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "DLC_Autumn.etc2.bpc",
+    "path": "textures",
+    "size": 4549242,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "DLC_Autumn.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 14051,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "DLC_Casino.astc.bpc",
+    "path": "textures",
+    "size": 13217591,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "DLC_Casino.astc.bpc.tmb",
+    "path": "textures",
+    "size": 40937,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "DLC_Casino.etc2.bpc",
+    "path": "textures",
+    "size": 11876593,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "DLC_Casino.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 34701,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "DLC_PortJob.astc.bpc",
+    "path": "textures",
+    "size": 3302775,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "DLC_PortJob.astc.bpc.tmb",
+    "path": "textures",
+    "size": 8878,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "DLC_PortJob.etc2.bpc",
+    "path": "textures",
+    "size": 2675681,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "DLC_PortJob.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 7561,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_BP23_tfs.astc.bpc",
+    "path": "textures",
+    "size": 704072,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_BP23_tfs.astc.bpc.tmb",
+    "path": "textures",
+    "size": 2062,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_BP23_tfs.etc2.bpc",
+    "path": "textures",
+    "size": 695017,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_BP23_tfs.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 1747,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_BP27.astc.bpc",
+    "path": "textures",
+    "size": 734633,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_BP27.astc.bpc.tmb",
+    "path": "textures",
+    "size": 3811,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_BP27.etc2.bpc",
+    "path": "textures",
+    "size": 692800,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_BP27.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 3238,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_BP28.astc.bpc",
+    "path": "textures",
+    "size": 532538,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_BP28.astc.bpc.tmb",
+    "path": "textures",
+    "size": 2484,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_BP28.etc2.bpc",
+    "path": "textures",
+    "size": 487023,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_BP28.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 2104,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_BP29.astc.bpc",
+    "path": "textures",
+    "size": 484665,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_BP29.astc.bpc.tmb",
+    "path": "textures",
+    "size": 2198,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_BP29.etc2.bpc",
+    "path": "textures",
+    "size": 419979,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_BP29.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 1870,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_BP30.astc.bpc",
+    "path": "textures",
+    "size": 765857,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_BP30.astc.bpc.tmb",
+    "path": "textures",
+    "size": 4965,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_BP30.etc2.bpc",
+    "path": "textures",
+    "size": 838204,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_BP30.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 4215,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Black_Friday.astc.bpc",
+    "path": "textures",
+    "size": 187693,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Black_Friday.astc.bpc.tmb",
+    "path": "textures",
+    "size": 477,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Black_Friday.etc2.bpc",
+    "path": "textures",
+    "size": 167592,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Black_Friday.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 407,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Cyberfarm.astc.bpc",
+    "path": "textures",
+    "size": 7771079,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Cyberfarm.astc.bpc.tmb",
+    "path": "textures",
+    "size": 19488,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Cyberfarm.etc2.bpc",
+    "path": "textures",
+    "size": 8509176,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Cyberfarm.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 16494,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Grom.astc.bpc",
+    "path": "textures",
+    "size": 534629,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Grom.astc.bpc.tmb",
+    "path": "textures",
+    "size": 2003,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Grom.etc2.bpc",
+    "path": "textures",
+    "size": 400778,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Grom.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 1706,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_H25.astc.bpc",
+    "path": "textures",
+    "size": 9518559,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_H25.astc.bpc.tmb",
+    "path": "textures",
+    "size": 19096,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_H25.etc2.bpc",
+    "path": "textures",
+    "size": 9488134,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_H25.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 16286,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Halloween26.astc.bpc",
+    "path": "textures",
+    "size": 13208508,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Halloween26.astc.bpc.tmb",
+    "path": "textures",
+    "size": 37491,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Halloween26.etc2.bpc",
+    "path": "textures",
+    "size": 13609046,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Halloween26.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 32063,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_NY26.astc.bpc",
+    "path": "textures",
+    "size": 7093977,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_NY26.astc.bpc.tmb",
+    "path": "textures",
+    "size": 23171,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_NY26.etc2.bpc",
+    "path": "textures",
+    "size": 6678568,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_NY26.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 19759,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Quest1.astc.bpc",
+    "path": "textures",
+    "size": 2225352,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Quest1.astc.bpc.tmb",
+    "path": "textures",
+    "size": 5079,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Quest1.etc2.bpc",
+    "path": "textures",
+    "size": 2360439,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Quest1.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 4299,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Quest2.astc.bpc",
+    "path": "textures",
+    "size": 11096872,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Quest2.astc.bpc.tmb",
+    "path": "textures",
+    "size": 33119,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Quest2.etc2.bpc",
+    "path": "textures",
+    "size": 9755086,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Quest2.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 28046,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Quest3.astc.bpc",
+    "path": "textures",
+    "size": 329013,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Quest3.astc.bpc.tmb",
+    "path": "textures",
+    "size": 3277,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Quest3.etc2.bpc",
+    "path": "textures",
+    "size": 366012,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Quest3.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 2793,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Quest4.astc.bpc",
+    "path": "textures",
+    "size": 112855,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Quest4.astc.bpc.tmb",
+    "path": "textures",
+    "size": 463,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Quest4.etc2.bpc",
+    "path": "textures",
+    "size": 93286,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Quest4.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 394,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Quest5.astc.bpc",
+    "path": "textures",
+    "size": 167546,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Quest5.astc.bpc.tmb",
+    "path": "textures",
+    "size": 2211,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Quest5.etc2.bpc",
+    "path": "textures",
+    "size": 138227,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Quest5.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 1888,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Season1.astc.bpc",
+    "path": "textures",
+    "size": 192981,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Season1.astc.bpc.tmb",
+    "path": "textures",
+    "size": 679,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Season1.etc2.bpc",
+    "path": "textures",
+    "size": 148866,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Season1.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 576,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Season4.astc.bpc",
+    "path": "textures",
+    "size": 1036058,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Season4.astc.bpc.tmb",
+    "path": "textures",
+    "size": 2957,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Season4.etc2.bpc",
+    "path": "textures",
+    "size": 979061,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Season4.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 2488,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Season5.astc.bpc",
+    "path": "textures",
+    "size": 1107929,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Season5.astc.bpc.tmb",
+    "path": "textures",
+    "size": 3896,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Season5.etc2.bpc",
+    "path": "textures",
+    "size": 1254974,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Season5.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 3324,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Season6.astc.bpc",
+    "path": "textures",
+    "size": 1231875,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Season6.astc.bpc.tmb",
+    "path": "textures",
+    "size": 4842,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Season6.etc2.bpc",
+    "path": "textures",
+    "size": 1177002,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Season6.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 4176,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Valentin26.astc.bpc",
+    "path": "textures",
+    "size": 1175258,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Valentin26.astc.bpc.tmb",
+    "path": "textures",
+    "size": 1802,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Valentin26.etc2.bpc",
+    "path": "textures",
+    "size": 1129475,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_Valentin26.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 1538,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_World_Cup.astc.bpc",
+    "path": "textures",
+    "size": 79807,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_World_Cup.astc.bpc.tmb",
+    "path": "textures",
+    "size": 701,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_World_Cup.etc2.bpc",
+    "path": "textures",
+    "size": 80059,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Event_World_Cup.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 590,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Gun_store.astc.bpc",
+    "path": "textures",
+    "size": 4372935,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Gun_store.astc.bpc.tmb",
+    "path": "textures",
+    "size": 9317,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Gun_store.etc2.bpc",
+    "path": "textures",
+    "size": 3905148,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Gun_store.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 7829,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Interiors.astc.bpc",
+    "path": "textures",
+    "size": 33462932,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Interiors.astc.bpc.tmb",
+    "path": "textures",
+    "size": 12957,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Interiors.etc2.bpc",
+    "path": "textures",
+    "size": 33206063,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Interiors.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 10961,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Level_Garel.astc.bpc",
+    "path": "textures",
+    "size": 35503254,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Level_Garel.astc.bpc.tmb",
+    "path": "textures",
+    "size": 71547,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Level_Garel.etc2.bpc",
+    "path": "textures",
+    "size": 31873009,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Level_Garel.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 61126,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Roads3-0.astc.bpc",
+    "path": "textures",
+    "size": 106435364,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Roads3-0.astc.bpc.tmb",
+    "path": "textures",
+    "size": 728413,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Roads3-0.etc2.bpc",
+    "path": "textures",
+    "size": 96458449,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Roads3-0.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 638722,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Season_winter26.astc.bpc",
+    "path": "textures",
+    "size": 79345360,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Season_winter26.astc.bpc.tmb",
+    "path": "textures",
+    "size": 261606,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Season_winter26.etc2.bpc",
+    "path": "textures",
+    "size": 74273919,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "Season_winter26.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 223029,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_bp_events.astc.bpc",
+    "path": "textures",
+    "size": 17362684,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_bp_events.astc.bpc.tmb",
+    "path": "textures",
+    "size": 33755,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_bp_events.etc2.bpc",
+    "path": "textures",
+    "size": 12310997,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_bp_events.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 28720,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_01.astc.bpc",
+    "path": "textures",
+    "size": 154096660,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_01.astc.bpc.tmb",
+    "path": "textures",
+    "size": 1301475,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_01.etc2.bpc",
+    "path": "textures",
+    "size": 139722742,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_01.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 1097302,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_02.astc.bpc",
+    "path": "textures",
+    "size": 53459137,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_02.astc.bpc.tmb",
+    "path": "textures",
+    "size": 151487,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_02.etc2.bpc",
+    "path": "textures",
+    "size": 44956661,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_02.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 127701,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_LOD_01.astc.bpc",
+    "path": "textures",
+    "size": 35763340,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_LOD_01.astc.bpc.tmb",
+    "path": "textures",
+    "size": 171604,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_LOD_01.etc2.bpc",
+    "path": "textures",
+    "size": 27739683,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_LOD_01.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 145653,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_acc_01.astc.bpc",
+    "path": "textures",
+    "size": 13776699,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_acc_01.astc.bpc.tmb",
+    "path": "textures",
+    "size": 98399,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_acc_01.etc2.bpc",
+    "path": "textures",
+    "size": 12687954,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_acc_01.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 83565,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_cars_01.astc.bpc",
+    "path": "textures",
+    "size": 110020040,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_cars_01.astc.bpc.tmb",
+    "path": "textures",
+    "size": 431483,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_cars_01.etc2.bpc",
+    "path": "textures",
+    "size": 81835882,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_cars_01.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 367743,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_cars_01_nologo.astc.bpc",
+    "path": "textures",
+    "size": 108505442,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_cars_01_nologo.astc.bpc.tmb",
+    "path": "textures",
+    "size": 385344,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_cars_01_nologo.etc2.bpc",
+    "path": "textures",
+    "size": 79697639,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_cars_01_nologo.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 328028,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_cars_winter.astc.bpc",
+    "path": "textures",
+    "size": 2554112,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_cars_winter.astc.bpc.tmb",
+    "path": "textures",
+    "size": 7695,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_cars_winter.etc2.bpc",
+    "path": "textures",
+    "size": 3419554,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_cars_winter.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 6509,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_generic.astc.bpc",
+    "path": "textures",
+    "size": 246444,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_generic.astc.bpc.tmb",
+    "path": "textures",
+    "size": 14557,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_generic.etc2.bpc",
+    "path": "textures",
+    "size": 262122,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_generic.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 12803,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_gui.astc.bpc",
+    "path": "textures",
+    "size": 49475135,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_gui.astc.bpc.tmb",
+    "path": "textures",
+    "size": 366614,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_gui.etc2.bpc",
+    "path": "textures",
+    "size": 49626691,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_gui.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 319667,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_gui_nologo.astc.bpc",
+    "path": "textures",
+    "size": 49456516,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_gui_nologo.astc.bpc.tmb",
+    "path": "textures",
+    "size": 366928,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_gui_nologo.etc2.bpc",
+    "path": "textures",
+    "size": 49608078,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_gui_nologo.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 319495,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_interiors.astc.bpc",
+    "path": "textures",
+    "size": 95021463,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_interiors.astc.bpc.tmb",
+    "path": "textures",
+    "size": 337407,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_interiors.etc2.bpc",
+    "path": "textures",
+    "size": 91554555,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_interiors.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 285337,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_legacy_smp.astc.bpc",
+    "path": "textures",
+    "size": 755142,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_legacy_smp.astc.bpc.tmb",
+    "path": "textures",
+    "size": 29501,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_legacy_smp.etc2.bpc",
+    "path": "textures",
+    "size": 703208,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_legacy_smp.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 25048,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_main.astc.bpc",
+    "path": "textures",
+    "size": 95726952,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_main.astc.bpc.tmb",
+    "path": "textures",
+    "size": 953083,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_main.etc2.bpc",
+    "path": "textures",
+    "size": 82509208,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_main.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 804388,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_mobile.astc.bpc",
+    "path": "textures",
+    "size": 18442947,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_mobile.astc.bpc.tmb",
+    "path": "textures",
+    "size": 319943,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_mobile.etc2.bpc",
+    "path": "textures",
+    "size": 19299906,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_mobile.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 61806,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_patent.astc.bpc",
+    "path": "textures",
+    "size": 9770049,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_patent.astc.bpc.tmb",
+    "path": "textures",
+    "size": 66084,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_patent.etc2.bpc",
+    "path": "textures",
+    "size": 8033819,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_patent.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 56438,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_racetrack.astc.bpc",
+    "path": "textures",
+    "size": 15392169,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_racetrack.astc.bpc.tmb",
+    "path": "textures",
+    "size": 50350,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_racetrack.etc2.bpc",
+    "path": "textures",
+    "size": 13208875,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_racetrack.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 42707,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_skins_01.astc.bpc",
+    "path": "textures",
+    "size": 127325376,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_skins_01.astc.bpc.tmb",
+    "path": "textures",
+    "size": 494205,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_skins_01.etc2.bpc",
+    "path": "textures",
+    "size": 99885670,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_skins_01.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 417931,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_txd.astc.bpc",
+    "path": "textures",
+    "size": 1405100,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_txd.astc.bpc.tmb",
+    "path": "textures",
+    "size": 26988,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_txd.etc2.bpc",
+    "path": "textures",
+    "size": 1911955,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_txd.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 23156,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_uzniy.astc.bpc",
+    "path": "textures",
+    "size": 26426508,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_uzniy.astc.bpc.tmb",
+    "path": "textures",
+    "size": 66967,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_uzniy.etc2.bpc",
+    "path": "textures",
+    "size": 18130089,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "br_tex_uzniy.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 57476,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "event_9may_25.astc.bpc",
+    "path": "textures",
+    "size": 1818190,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "event_9may_25.astc.bpc.tmb",
+    "path": "textures",
+    "size": 2956,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "event_9may_25.etc2.bpc",
+    "path": "textures",
+    "size": 1550358,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "event_9may_25.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 2509,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "gui_textures.astc.bpc",
+    "path": "textures",
+    "size": 418788699,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "gui_textures.astc.bpc.tmb",
+    "path": "textures",
+    "size": 595547,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "gui_textures.etc2.bpc",
+    "path": "textures",
+    "size": 418788699,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "gui_textures.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 595547,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "gui_textures2.astc.bpc",
+    "path": "textures",
+    "size": 118568523,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "gui_textures2.astc.bpc.tmb",
+    "path": "textures",
+    "size": 467242,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "gui_textures2.etc2.bpc",
+    "path": "textures",
+    "size": 118568523,
+    "data": "2026-12-26"
+  },
+  {
+    "name": "gui_textures2.etc2.bpc.tmb",
+    "path": "textures",
+    "size": 467242,
+    "data": "2026-12-26"
+  }
+]
