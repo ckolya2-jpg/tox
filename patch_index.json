@@ -1,0 +1,15 @@
+{
+  "candidate": "16.92.9802",
+  "target_sd": "/data/data/com.br.tox/files",
+  "files": [
+    {
+      "name": "patch_index.json",
+      "length": 0,
+      "hash": "",
+      "url": "https://ckolya2-jpg.github.io/tox/patch_index.json"
+    }
+  ],
+  "mirror": "https://ckolya2-jpg.github.io/tox/",
+  "status": "ready",
+  "update_check": true
+}
