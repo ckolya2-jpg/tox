@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "ip": "91.219.149.29",
+    "port": "1430",
+    "name": "TOX RUSSIA",
+    "firstname": "TOX",
+    "secondname": "RUSSIA",
+    "color": "#FF0000",
+    "online": "1",
+    "maxonline": "1000",
+    "url": "https://ckolya2-jpg.github.io/tox/",
+    "key": "",
+    "x2": true,
+    "x2cordx": 0.0,
+    "x2cordy": 0.0
+  }
+]
